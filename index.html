@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>React Scratch</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div id="header">
+      <!-- if we try to pass h1 here then it not change the original content with root one. means below h1 won't work-->
+      <h1>
+        it doesn't work as the original content is rendering from the root
+      </h1>
+    </div>
+    <div id="root">
+      <h1>Sujawal is here!</h1>
+      <h1>Hello Below of header</h1>
+    </div>
+  </body>
+  <script>
+    // const heading = document.createElement("h2");
+    // heading.innerHTML = "Hello From New Series";
+
+    // const root = document.getElementById("root");
+    // root.appendChild(heading);
+  </script>
+  <script
+    crossorigin
+    src="https://unpkg.com/react@18/umd/react.development.js"
+  ></script>
+  <script
+    crossorigin
+    src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"
+  ></script>
+
+  <script src="App.js"></script>
+</html>
